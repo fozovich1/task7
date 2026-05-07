@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<title>Object Methods</title>
+</head>
+<body>
+
+<h1>Результати</h1>
+
+<script>
+
+
+// Завдання 1
+
+
+function sumSalaries(salaries) {
+    let sum = 0;
+
+    for (let salary of Object.values(salaries)) {
+        sum += salary;
+    }
+
+    return sum;
+}
+
+document.write("<h2>Завдання 1</h2>");
+
+let salaries = {
+    John: 1000,
+    Ann: 1600,
+    Pete: 1300
+};
+
+document.write("Сума зарплат: " + sumSalaries(salaries) + "<br><br>");
+
+
+
+// Завдання 2
+
+
+function count(obj) {
+    return Object.keys(obj).length;
+}
+
+document.write("<h2>Завдання 2</h2>");
+
+let user = {
+    name: "Тарас",
+    age: 20,
+    city: "Kyiv"
+};
+
+document.write("Кількість властивостей: " + count(user) + "<br><br>");
+
+
+
+// Завдання 3
+
+let person = {
+    name: "John",
+    years: 30
+};
+
+let {
+    name,
+    years: age,
+    isAdmin = false
+} = person;
+
+document.write("<h2>Завдання 3</h2>");
+
+document.write("name: " + name + "<br>");
+document.write("age: " + age + "<br>");
+document.write("isAdmin: " + isAdmin + "<br>");
+
+</script>
+
+</body>
+</html>
